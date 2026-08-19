@@ -1,0 +1,26 @@
+h1{
+    color:rgb(133, 41, 219);
+    text-align: center;
+}
+h2{
+    color:rgb(0, 195, 255);
+    font-size:  30px;
+}
+header{background-color: rgb(247, 176, 176);
+}
+body{background-color: rgb(242, 243, 172);
+}
+footer{background-color: rgb(182, 177, 255);
+}
+
+a{
+color: aliceblue;
+}
+#mandioca{color: aqua;
+}
+#manzana{color: aqua;
+}
+#naranja{color: aqua;
+}
+#ojo{color: aqua;
+}

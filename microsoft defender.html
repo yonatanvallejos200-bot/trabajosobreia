@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Cómo funciona Microsoft Defender?</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+
+
+        <br>
+        <h2> ejemplo </h2>
+        <h1>Microsoft Defender al Descubierto</h1>
+        <p>¿Qué hace exactamente y cómo funciona el guardián de tu sistema?</p>
+        <nav>
+<a href="bitdefender total security.html">Bitdefender</a>
+<a href="malwarebytes.html">Malwarebytes</a>
+<a href="index.html">Inicio</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <h2 class="section-title">1. ¿Qué hace exactamente?</h2>
+        <p id="ojo">Microsoft Defender ya no es un simple buscador de virus. Sus tareas exactas se dividen en dos frentes:</p>
+        
+        <div class="grid-tasks">
+            <div class="card">
+                <h3>Escudo en Tiempo Real</h3>
+                <p>Analiza de inmediato cada archivo que descargas, cada programa que abres y cada memoria USB que conectas antes de que se ejecuten en tu sistema.</p>
+            </div>
+            <div class="card">
+                <h3>Bloqueo de Ransomware</h3>
+                <p>Vigila tus carpetas personales (Documentos, Fotos, etc.). Si un programa desconocido intenta modificar o cifrar en masa tus archivos, lo detiene en el acto.</p>
+            </div>
+            <div class="card proactive">
+                <h3>Filtro de Navegación (SmartScreen)</h3>
+                <p>Bloquea páginas web maliciosas que intentan robar tus contraseñas (phishing) y detiene descargas fraudulentas antes de que dañen tu navegador.</p>
+            </div>
+            <div class="card proactive">
+                <h3>Firewall de Red</h3>
+                <p>Controla los "puertos" de tu computadora. Decide qué programas tienen permiso para enviar o recibir información a través de Internet, evitando intrusiones.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">2. ¿Cómo funciona? (El proceso interno)</h2>
+        <p>Cuando un archivo o programa interactúa con tu computadora, Defender ejecuta un proceso analítico inteligente en milisegundos:</p>
+
+        
+
+        <div class="flowchart">
+            <div class="flow-step">
+                <div class="step-num">1</div>
+                <div class="step-content">
+                    <h4>Análisis de Firmas Locales</h4>
+                    <p>El programa compara el archivo con una base de datos interna de virus ya conocidos ("firmas"). Si coincide con un virus de la lista, lo destruye o lo pone en cuarentena inmediatamente.</p>
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="step-num">2</div>
+                <div class="step-content">
+                    <h4>Análisis Heurístico y de Comportamiento</h4>
+                    <p>Si el archivo es nuevo y no está en la lista de virus conocidos, Defender observa <strong>qué intenta hacer</strong>. Si un programa "calculadora" intenta modificar el registro del sistema o borrar archivos del sistema, lo detecta como sospechoso por su mala conducta.</p>
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="step-num">3</div>
+                <div class="step-content">
+                    <h4>Consulta a la Inteligencia en la Nube</h4>
+                    <p>Si aún hay dudas, Defender envía un "hash" (una huella digital única) del archivo a la nube de Microsoft. Allí, una Inteligencia Artificial que analiza miles de millones de datos globales decide en milisegundos si es seguro o una nueva amenaza (ataque de día cero).</p>
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="step-num">4</div>
+                <div class="step-content">
+                    <h4>Aislamiento o Mitigación</h4>
+                    <p>Si se confirma el peligro, bloquea la ejecución del software, lo mueve a la "Cuarentena" (donde no puede hacer daño) y te envía una notificación alertándote del bloqueo.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="note-box">
+            <strong>En conclusión:</strong> Funciona combinando una lista tradicional de virus, un vigilante del comportamiento de los programas y una supercomputadora con Inteligencia Artificial en la nube. Al estar integrado directamente en el núcleo (kernel) de Windows, hace todo esto consumiendo muchísima menos batería y memoria RAM que los antivirus antiguos.
+        </div>
+
+    </div>
+    <div style="text-align: center;">
+<img src="imagenes/microsoft defender.png">
+</div>
+    <footer>
+        <p>Explicación técnica de Microsoft Defender estructurada para fácil lectura. 2026.</p>
+        <P>LAUTARO USTARROZ
+            Curso:4A
+            Escuela:EETP 468
+            Profesora:Jaqueline
+        </P>
+    </footer>
+
+</body>
+</html>
